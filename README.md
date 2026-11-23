@@ -1,0 +1,12 @@
+# Pocket Player
+
+A pocket media player tool from the J-Dawgs Digital Dollar Store line.
+
+Store: https://digitaldollarstore.org/
+Hub: https://jdawgsindustries.com/
+
+**No fancy logos. Just quality products.**
+
+No ads. We never sell your information.
+
+© J-Dawgs Industries
